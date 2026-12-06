@@ -1,0 +1,1 @@
+Read README.md, AGENTS.md and docs/LLM_HANDOFF.md. Inventory the requested conversion route, inspect its original CLI and tests, and preserve donor settings and all supported programming. Keep private inputs and generated reports outside the public repo. Clearly distinguish tested results from untested assumptions.
