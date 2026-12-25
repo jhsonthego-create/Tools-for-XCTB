@@ -1,0 +1,8 @@
+# Example only; no real values. Set these in your local process environment.
+# Default-protected XCTB requires the seed; CTB2 and DBN require key/IV.
+# Header inspection of XCTB/CTB2 and decoded XML input need no material.
+XCTB_SEED_HEX=<locally supplied hex bytes>
+CTB2_KEY_HEX=<locally supplied 8-byte key in hex>
+CTB2_IV_HEX=<locally supplied 8-byte IV in hex>
+# CPS1 direct conversion additionally requires a local codeplug.cfg.
+# Never paste its contents into a public issue, commit or chat handoff.
